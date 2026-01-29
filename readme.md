@@ -17,3 +17,5 @@
 ### Data
  #### The dataset found in
     - data/pricerunner_aggregate.csv
+  #### Dataset Link
+   - https://archive.ics.uci.edu/dataset/837/product+classification+and+clustering
